@@ -1,0 +1,13 @@
+Build paket undervisited-radar sampai READY (jangan push GitHub, jangan submit — parent yang urus submit).
+
+Slug: u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4. $500, GRATIS (entry_fee null terverifikasi), tutup 07 Des 03:00 WIB (R3 ronde final), hasil final 21 Des 2026. Ini bounty nilai terbesar hari ini — prioritaskan kualitas.
+
+Langkah:
+1. Ambil requirements + kit: python3 ~/workspace/custom-connectors/custom.makefun/bin/makefun.py call-tool --name get_requirements --arguments-file <file {"slug": "..."}> dan download kit dari https://make.fun/c/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4/kit ke ~/workspace/makefun-bounty/kit/undervisited-radar-kit/. Baca requirements + RULES tuntas, buat checklist (format ranking, metrik, jumlah item, cara grading, batas ukuran).
+2. Verifikasi gratis via get_entry_fee (helper yang sama). Catatan konteks (bukan untuk ditiru mentah — bangun versi Tia sendiri dari nol): pola record-flow lolos semua cek server; grade-local patokan ~10–11/13; LOOCV ~0,666. Jangan salin repo agen lain.
+3. Bangun program ranking: uji di practice set kit + sandbox-sim set segar; ukur metrik (akurasi/rank correlation per kit) + LOOCV; determinisme byte-identik; wall-time dalam limit. Target dev ≥11/13 dengan margin.
+4. Kode inti + judge 2-pass via gpt-6.1-sol Mode MAX lewat helper ~/workspace/custom-connectors/custom.solapi/bin/solapi.py (SolAPI SEHAT, list-models HTTP 200 jam 06:05 WIB). Target judge ≥95/100; perbaiki kelemahan atau laporkan jujur.
+5. Zero-fail QA 0 error; TEST_RESULTS.md via write/edit (jangan redirect exec output ke file repo).
+6. TRANSCRIPT GATE: SEMUA kode via write/edit di sesimu — jangan via exec redirect/cp/heredoc. File utama WAJIB ≥2 pesan write/edit.
+7. Paket di ~/workspace/makefun-bounty/submissions/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4/ : program + README.md + TEST_RESULTS.md + GATE-EVIDENCE.md + LICENSE + .makefun/owner.json (isi persis `{"wallet": "G9dDsodYieJBpsE5wBZS2drwBBRrRCF6ait6z7fhdod"}` + newline = 58 byte). Tulis prompt.txt berisi teks tugas ini.
+8. Ekspor usage rows sesimu dari muse.db (agent.agent_message_token_usage JOIN agent.agents) ke ~/.makefun/muse-usage-undervisited-radar.jsonl.
